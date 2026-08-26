@@ -28,7 +28,7 @@ I also build academic and personal projects around data processing, APIs, local 
 | Project | Main stack | Scope |
 |---|---|---|
 | [KPayment Architecture Case Study](https://github.com/idrisshrs/KPayment-Architecture-Case-Study) | FastAPI · Rails · PostgreSQL · React Native · Render | Internship case study: backend/analysis-service integration, cloud migration and application stabilisation |
-| [Hub'Eau Water Quality Data Platform](https://github.com/idrisshrs/Maritime-Data-Analytics-Platform) | Python · Flask · PostgreSQL · REST API | Academic data application combining local reference data with Hub'Eau measurements |
+| [Hub'Eau Water Quality Data Platform](https://github.com/idrisshrs/Hubeau-Water-Quality-Platform) | Python · Flask · PostgreSQL · REST API | Academic data application combining local reference data with Hub'Eau measurements |
 | [Local LLM Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Docker · Ollama · Open WebUI | Self-hosted local LLM lab and model configuration |
 | [Vélib Graph Network Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | Python · Graph algorithms · Folium | Academic graph-optimisation project using Paris Vélib' open data |
 | [Linux Infrastructure Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | Debian · Bash · DNS · DHCP · Apache | Academic Linux/network administration project with installation automation |
