@@ -1,9 +1,9 @@
 <div align="center">
 
 # Idriss Haroussi
-### Infrastructure & Production Systems Engineer
+### BUT3 Computer Science Student | Data · Backend · Applied AI
 
-**BUT Informatique @ UPEC** · Colombes, France · Seeking Apprenticeship Sept 2027
+**UPEC - IUT Créteil-Vitry** · Colombes, France · Seeking an apprenticeship from **September 2026**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/idriss-haroussi)
 [![GitHub](https://img.shields.io/badge/GitHub-idrisshrs-181717?style=flat&logo=github)](https://github.com/idrisshrs)
@@ -12,58 +12,65 @@
 
 ---
 
-## About
+## Profile
 
-Second-year CS student at UPEC, currently interning at **Kobenzo Wallet** (April–June 2026).
+Third-year **BUT Informatique** student at UPEC, IUT Créteil-Vitry, following the official pathway **Administration, gestion et exploitation des données**.
 
-What I actually did there: built a market prediction microservice from scratch (RSI, MACD, Bollinger + RSS scraping), then migrated the full production stack from a dead AWS setup to Render — Rails, FastAPI, PostgreSQL, all three live.
+My strongest areas are **data, Python/SQL and backend development**, with hands-on exposure to cloud deployment, mobile applications, automation and applied AI.
 
-Focus areas: cloud infra, MLOps pipelines, system security. Not interested in research. Interested in things that run in production.
+During an 8-week internship at **Kobenzo Wallet**, I contributed to an existing production mobile application using React Native, Ruby on Rails, FastAPI and PostgreSQL. My work included a FastAPI market-analysis service, service integration, infrastructure migration/stabilisation on Render, database migration, debugging and Android deployment work.
 
----
-
-## Stack
-
-```
-Infrastructure   Docker · Linux (Debian/Ubuntu) · Bash · VPS (Hetzner) · Render
-Backend          Ruby on Rails · FastAPI · Flask · Python · PostgreSQL · SQLite
-DevOps           Git · GitHub Actions · CI/CD · patch-package · Docker Compose
-MLOps            Ollama · Open WebUI · LLM deployment · Prompt Engineering
-Security         Kali Linux · Nmap · Wireshark · Metasploit · OSINT
-```
+I also build academic and personal projects around data processing, APIs, local LLMs, workflow automation and mobile applications.
 
 ---
 
-## Projects
+## Selected Work
 
-| Project | Stack | What it does |
+| Project | Main stack | Scope |
 |---|---|---|
-| [KPayment-Architecture-Case-Study](https://github.com/idrisshrs/KPayment-Architecture-Case-Study) | Rails · FastAPI · PostgreSQL · Docker · Render | Production crypto app: AI prediction module + cloud migration (internship) |
-| [Local-LLM-Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Docker · Ollama · Debian · Open WebUI | Private LLM stack on personal VPS, no external API |
-| [Network-Vulnerability-Audit](https://github.com/idrisshrs/Network-Vulnerability-Audit) | Kali · Nmap · Metasploit · Wireshark | Offensive security audit on local infrastructure |
-| [Maritime-Data-Analytics-Platform](https://github.com/idrisshrs/Maritime-Data-Analytics-Platform) | Flask · PostgreSQL · Python · ETL | Water quality analytics platform with automated ingestion pipeline |
-| [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | Python · C · Kruskal · Delaunay | Graph optimization algorithms on Paris Vélib' network data |
+| [KPayment Architecture Case Study](https://github.com/idrisshrs/KPayment-Architecture-Case-Study) | FastAPI · Rails · PostgreSQL · React Native · Render | Internship case study: backend/AI service integration, cloud migration and production stabilisation |
+| [Hub'Eau Water Quality Data Platform](https://github.com/idrisshrs/Maritime-Data-Analytics-Platform) | Python · Flask · PostgreSQL · REST API | Academic data application combining local station data with live Hub'Eau measurements |
+| [Local LLM Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Docker · Ollama · Open WebUI | Self-hosted local LLM lab, model configuration and reproducible deployment |
+| [Vélib Graph Network Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | Python · Graph algorithms · Folium | Academic graph-optimisation project using Paris Vélib' open data |
+| [Linux Infrastructure Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | Debian · Bash · DNS · DHCP · Apache | Academic Linux/network administration project with deployment automation |
+
+### Private / ongoing projects
+
+- **Aubaine** - mobile application project using Expo/React Native/TypeScript with a FastAPI/PostgreSQL backend.
+- **Video knowledge pipeline** - Python/Faster-Whisper pipeline for GPU-assisted transcription, corpus consolidation, quality checks and semantic organisation.
+- **n8n automation workflows** - Docker-based workflows combining search, scoring, local LLM processing and notifications.
 
 ---
 
-## Currently
+## Technologies Used in Projects
 
+```text
+Data        Python · SQL · PostgreSQL · MySQL · SQLite · data ingestion/cleaning
+Backend     FastAPI · Flask · Ruby on Rails · REST APIs
+Mobile      React Native · Expo · TypeScript
+Infra       Docker · Render · Linux · Git · GitHub
+AI / Auto   Faster-Whisper · Ollama · n8n · local LLM workflows
+Labs        VMware · Kali Linux · networking/security fundamentals
 ```
-[ IN PROGRESS ]  AWS Certified Solutions Architect Associate
-[ NEXT ]         Kubernetes (CKA)
-[ ONGOING ]      TryHackMe — offensive security practice
-```
+
+I use AI coding assistants extensively as part of my development workflow, while relying on tests, debugging, documentation and runtime validation to verify the result.
 
 ---
 
 ## What I'm Looking For
 
-**Apprenticeship starting September 2027** — Cloud/DevOps, MLOps/AI Infrastructure, or DevSecOps.
+An **apprenticeship starting September 2026 in Île-de-France**.
 
-Target: GAFAM Paris offices, Datadog, Scaleway, OVHcloud, Mistral AI, or any product company with real infrastructure problems.
+Priority areas:
+
+- Data / data-oriented development
+- Backend development
+- Applied AI / automation
+- Cloud / DevOps junior roles
+- Software development roles with a strong technical learning component
 
 ---
 
 <div align="center">
-<sub>Open to collaboration on infrastructure, DevOps, and security projects.</sub>
+<sub>Currently building practical experience across data, backend systems and AI-assisted software development.</sub>
 </div>
