@@ -15,9 +15,11 @@
 
 Third-year **BUT Informatique** student at UPEC, IUT Créteil-Vitry, following the official pathway **Administration, gestion et exploitation des données**.
 
-My strongest areas are **data, Python/SQL and backend development**, with hands-on exposure to cloud deployment, mobile applications, automation and applied AI.
+My strongest areas are **data, Python/SQL and backend development**, with hands-on exposure to deployment, mobile applications, automation and applied AI.
 
 During an 8-week internship at **Kobenzo Wallet**, I contributed to an existing mobile application using React Native, Ruby on Rails, FastAPI and PostgreSQL. My work included a FastAPI market-analysis service, service integration, infrastructure migration/stabilisation on Render, database migration, debugging and Android deployment work.
+
+I then continued working on K-Payment in **July-August 2026** through a development mission focused on application stabilisation, frontend/backend debugging, service integrations and Android preparation/deployment.
 
 I also build academic and personal projects around data processing, APIs, local LLMs, workflow automation and mobile applications.
 
@@ -27,10 +29,10 @@ I also build academic and personal projects around data processing, APIs, local 
 
 | Project | Main stack | Scope |
 |---|---|---|
-| [KPayment Architecture Case Study](https://github.com/idrisshrs/KPayment-Architecture-Case-Study) | FastAPI · Rails · PostgreSQL · React Native · Render | Internship case study: backend/analysis-service integration, cloud migration and application stabilisation |
+| [KPayment Architecture Case Study](https://github.com/idrisshrs/KPayment-Architecture-Case-Study) | FastAPI · Rails · PostgreSQL · React Native · Render | Internship case study: backend/analysis-service integration, infrastructure migration and application stabilisation |
 | [Hub'Eau Water Quality Data Platform](https://github.com/idrisshrs/Hubeau-Water-Quality-Platform) | Python · Flask · PostgreSQL · REST API | Academic data application combining local reference data with Hub'Eau measurements |
-| [Local LLM Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Docker · Ollama · Open WebUI | Self-hosted local LLM lab and model configuration |
 | [Vélib Graph Network Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | Python · Graph algorithms · Folium | Academic graph-optimisation project using Paris Vélib' open data |
+| [Local LLM Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Docker · Ollama · Open WebUI | Self-hosted local LLM lab and model configuration |
 | [Linux Infrastructure Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | Debian · Bash · DNS · DHCP · Apache | Academic Linux/network administration project with installation automation |
 
 ### Private / ongoing projects
@@ -60,11 +62,11 @@ An **apprenticeship starting September 2026 in Île-de-France**.
 
 Priority areas:
 
-- Data / data-oriented development
-- Backend development
+- Data / BI / Data Quality / Data Management
+- Backend Python / API / data-oriented development
 - Applied AI / automation
-- Cloud / DevOps junior roles
-- Software development roles with a strong technical learning component
+- Junior Data Engineering opportunities when the stack is compatible
+- Cloud / DevOps junior roles selectively
 
 ---
 
