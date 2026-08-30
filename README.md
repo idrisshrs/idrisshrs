@@ -5,6 +5,7 @@
 
 **UPEC - IUT Créteil-Vitry** · Colombes, France · Seeking an apprenticeship from **September 2026**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20my%20work-111111?style=flat)](https://idriss-haroussi-portfolio.hfakaopj3.chatgpt.site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/idriss-haroussi)
 
 </div>
@@ -16,6 +17,8 @@
 Third-year **BUT Informatique** student at UPEC, IUT Créteil-Vitry, following the official pathway **Administration, gestion et exploitation des données**.
 
 My strongest areas are **data, Python/SQL and backend development**, with hands-on exposure to deployment, mobile applications, automation and applied AI.
+
+My full portfolio, project evidence and targeted CVs are available here: **[idriss-haroussi-portfolio](https://idriss-haroussi-portfolio.hfakaopj3.chatgpt.site/)**.
 
 During an 8-week internship at **Kobenzo Wallet**, I contributed to an existing mobile application using React Native, Ruby on Rails, FastAPI and PostgreSQL. My work included a FastAPI market-analysis service, service integration, infrastructure migration/stabilisation on Render, database migration, debugging and Android deployment work.
 
