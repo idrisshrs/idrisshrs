@@ -3,7 +3,7 @@
 # Idriss Haroussi
 ### BUT3 Computer Science Student | Data · Backend · Applied AI
 
-**UPEC - IUT Créteil-Vitry** · Colombes, France · Seeking an apprenticeship from **September 2026**
+**UPEC - IUT Créteil-Vitry** · Colombes, France · Seeking an apprenticeship (start by **end of 2026**, then **September 2027**)
 
 [![Open Portfolio](https://img.shields.io/badge/Open_Portfolio-111111?style=flat)](https://idrisshrs.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/idriss-haroussi)
@@ -59,7 +59,7 @@ Labs        VMware · Kali Linux · networking/security fundamentals
 
 ## What I'm Looking For
 
-An **apprenticeship starting September 2026 in Île-de-France**.
+An **apprenticeship in Île-de-France**, starting by the end of 2026 at the latest (12 months), or from September 2027 for the next campaign.
 
 Priority areas:
 
