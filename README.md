@@ -40,7 +40,7 @@ Le détail, les preuves et les limites de chaque projet sont sur le [portfolio](
 
 | Dépôt | Contenu |
 |---|---|
-| [Market-Analysis-Service-Case-Study](https://github.com/idrisshrs/Market-Analysis-Service-Case-Study) | Étude de cas rédigée de ma contribution au stage : un service d'analyse de marché FastAPI relié à une application mobile existante, migration vers Render. Aucun code de l'entreprise n'est publié. |
+| [Analyse-de-marche-etude-de-cas](https://github.com/idrisshrs/Analyse-de-marche-etude-de-cas) | Étude de cas rédigée de ma contribution au stage : un service d'analyse de marché FastAPI relié à une application mobile existante, migration vers Render. Aucun code de l'entreprise n'est publié. |
 | [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | SAÉ 2.02 (BUT 1) : graphe de proximité des stations Vélib' (triangulation de Delaunay avec SciPy), classe de graphe et Jarník-Prim implémentés mais non appliqués aux stations, carte Folium. |
 | [Local-LLM-Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Environnement de test local : Ollama et Open WebUI sous Docker Compose, avec un Modelfile. |
 | [Linux-Infrastructure-Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | SAÉ 2.03 (BUT 1) : script Bash qui installe Apache2, Bind9 et ISC DHCP sur une maquette de TP. Il ne configure aucun des trois services. |
