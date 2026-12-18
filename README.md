@@ -67,7 +67,7 @@ Python · Bash · Docker Compose · Ollama · Open WebUI · SciPy · Folium · G
 Pratiqué en stage ou en projet privé (code non public) :
 
 ```text
-Backend     FastAPI · PostgreSQL · SQL · Flask (Hub'Eau, projet universitaire)
+Backend     FastAPI · PostgreSQL · SQL
 Mobile      React Native · Expo · TypeScript
 Infra       Render · GitHub Actions · Docker
 IA          LM Studio · Qdrant · AnythingLLM · Faster-Whisper
