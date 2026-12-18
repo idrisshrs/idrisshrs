@@ -1,9 +1,9 @@
 <div align="center">
 
 # Idriss Haroussi
-### Data · Backend · Applied AI
+### Backend · IA appliquée
 
-BUT3 Computer Science student at **UPEC - IUT Créteil-Vitry** · Île-de-France
+Étudiant en BUT 3 Informatique à l'**IUT de Créteil-Vitry (UPEC)** · Île-de-France
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat)](https://idrisshrs.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/idriss-haroussi/)
@@ -12,57 +12,68 @@ BUT3 Computer Science student at **UPEC - IUT Créteil-Vitry** · Île-de-France
 
 ---
 
-## About
+## Ce que je cherche
 
-Third-year **BUT Informatique** student on the *Administration, gestion et exploitation des données* pathway. My strongest areas are **data, Python/SQL and backend development**, with practical experience in deployment, mobile applications, automation and applied AI.
+Un **stage backend du 8 mars au 11 juin 2027** (14 semaines), puis une **alternance backend dès septembre 2027** (sous réserve d'admission), en Île-de-France.
 
-During an 8-week internship at **Kobenzo Wallet** (April to June 2026), I contributed to an existing mobile application (K-Payment, React Native, Ruby on Rails, PostgreSQL). I built a FastAPI market-analysis service, integrated it with the main backend, and worked on the infrastructure migration to Render, database migration, debugging and Android deployment preparation. I continued working on the application in July and August 2026.
+*English: BUT 3 Computer Science student (UPEC, IUT Créteil-Vitry), looking for a backend internship from 8 March to 11 June 2027, then a backend work-study contract from September 2027, in the Paris region. Portfolio in English: [idrisshrs.github.io/en](https://idrisshrs.github.io/en/).*
 
-Alongside this, I work on academic and personal projects around data processing, graph algorithms, APIs, local LLMs and workflow automation.
+Domaines visés, dans cet ordre :
+
+- développement backend et API (Python, FastAPI, PostgreSQL) ;
+- IA appliquée et automatisation (RAG local, agents avec validation humaine) ;
+- données et SQL.
 
 ---
 
-## Public projects
+## À propos
 
-| Project | Stack | Scope |
-|---|---|---|
-| [KPayment Architecture Case Study](https://github.com/idrisshrs/KPayment-Architecture-Case-Study) | FastAPI · Rails · PostgreSQL · React Native · Render | Public write-up of my internship contribution: analysis service, backend integration, infrastructure migration. No proprietary code is published. |
-| [Vélib Graph Network Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | Python · Delaunay · Jarník-Prim · Folium | Academic project (BUT): Delaunay proximity graph on the Vélib' stations (Paris open data), Jarník-Prim implementation and interactive Folium map. |
-| [Local LLM Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Docker · Ollama · Open WebUI | Self-hosted local LLM environment with custom assistants defined through Modelfiles. |
-| [Linux Infrastructure Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | Debian · Bash · Bind9 · ISC DHCP · Apache | Academic project (BUT): Linux server and network services in a virtual machine. A Bash script installs the services, DNS and DHCP configuration is done manually. |
+Je suis en troisième année de **BUT Informatique**, parcours *Administration, gestion et exploitation des données*. Je développe des API, des automatisations et des outils d'IA appliquée, et je cherche à savoir pour chacun ce qu'il fait, où il s'arrête et comment le vérifier.
 
-### Private projects
+Pendant un stage de 8 semaines (20 avril au 12 juin 2026) dans une petite entreprise, KOBENZO, j'ai contribué à une application mobile existante : un service d'analyse de marché en Python et FastAPI relié à son backend Ruby on Rails, puis une contribution à la migration des services vers Render et à la préparation des builds Android. J'ai poursuivi le développement de l'application après le stage (juillet et août 2026). L'application et son backend existaient avant mon arrivée : je décris ma contribution, pas le produit.
 
-Some of my work is kept private, either because it is still in progress or because it involves third-party material.
+Le détail, les preuves et les limites de chaque projet sont sur le [portfolio](https://idrisshrs.github.io/).
 
-- **Hub'Eau water quality data platform** ([project page](https://idrisshrs.github.io/laboratoire/hub-eau/)): academic Python/Flask/PostgreSQL application combining reference data with Hub'Eau measurements.
-- **Aubaine**: mobile application project (Expo, React Native, TypeScript) with a FastAPI/PostgreSQL backend.
-- **Video knowledge pipeline**: Python and Faster-Whisper pipeline for transcription, corpus consolidation and quality checks.
-- **n8n automation workflows**: Docker-based workflows combining search, scoring, local LLM processing and notifications.
+---
+
+## Projets publics
+
+| Dépôt | Contenu |
+|---|---|
+| [Market-Analysis-Service-Case-Study](https://github.com/idrisshrs/Market-Analysis-Service-Case-Study) | Étude de cas rédigée de ma contribution au stage : un service d'analyse de marché FastAPI relié à une application mobile existante, migration vers Render. Aucun code de l'entreprise n'est publié. |
+| [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | SAÉ 2.02 (BUT 1) : graphe de proximité des stations Vélib' (triangulation de Delaunay avec SciPy), classe de graphe et Jarník-Prim implémentés mais non appliqués aux stations, carte Folium. |
+| [Local-LLM-Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Environnement de test local : Ollama et Open WebUI sous Docker Compose, avec un Modelfile. |
+| [Linux-Infrastructure-Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | SAÉ 2.03 (BUT 1) : script Bash qui installe Apache2, Bind9 et ISC DHCP sur une maquette de TP. Il ne configure aucun des trois services. |
+
+## Projets privés
+
+Le code de mes projets privés (assistant RAG local, Chatbot IAM, Aubaine, LOCAL AI) est présenté en entretien. Leurs fiches sont sur le portfolio.
+
+- **Aubaine** : application Android (React Native, Expo, TypeScript) et API FastAPI avec PostgreSQL. Projet personnel, testé en interne, non publié.
+- **LOCAL AI** : agents et modèles locaux avec validation humaine avant les actions à risque.
+- **Assistant RAG local** : chaîne de la vidéo publique à un assistant interrogeable sur mon poste (transcription Whisper, corpus versionné, AnythingLLM). La qualité de ses réponses n'a pas été évaluée.
+- **Chatbot IAM** : projet à deux, ma part est l'essentiel de ce qui a été ajouté au socle fourni (authentification, audit, garde-fous).
 
 ---
 
 ## Technologies
 
+Ce qui est visible dans le code public :
+
 ```text
-Data        Python · SQL · PostgreSQL
-Backend     FastAPI · Flask · Ruby on Rails · REST APIs
+Python · Bash · Docker Compose · Ollama · Open WebUI · SciPy · Folium · Git
+```
+
+Pratiqué en stage ou en projet privé (code non public) :
+
+```text
+Backend     FastAPI · PostgreSQL · SQL · Flask (Hub'Eau, projet universitaire)
 Mobile      React Native · Expo · TypeScript
-Infra       Docker · Render · Linux · Git · GitHub
-AI / Auto   Ollama · Faster-Whisper · n8n · local LLM workflows
+Infra       Render · GitHub Actions · Docker
+IA          LM Studio · Qdrant · AnythingLLM · Faster-Whisper
+Stage       Ruby on Rails : backend existant auquel j'ai branché mon service
 ```
 
 ---
 
-## What I'm looking for
-
-An **alternance (work-study contract) in Île-de-France**, and otherwise a **14-week internship from 8 March to 11 June 2027**.
-
-Target areas:
-
-- Data, BI, data quality and data management
-- Python backend and data-oriented API development
-- Applied AI and automation
-- Junior data engineering, when the stack fits
-
-You can reach me through [LinkedIn](https://www.linkedin.com/in/idriss-haroussi/) or my [portfolio](https://idrisshrs.github.io/).
+Pour me joindre : [LinkedIn](https://www.linkedin.com/in/idriss-haroussi/) ou le [portfolio](https://idrisshrs.github.io/).
