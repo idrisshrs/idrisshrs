@@ -30,7 +30,7 @@ BUT 3 Informatique, UPEC (IUT de Créteil-Vitry) · Île-de-France
 | Projet | Ce qu'il fait | Technologies |
 |---|---|---|
 | [Chatbot IAM](https://idrisshrs.github.io/laboratoire/chatbot-iam/) | Gérer des comptes et des droits en français. Projet à deux sur un socle fourni : j'ai développé l'authentification, le journal d'audit et les contrôles d'accès | FastAPI, React, MidPoint, OpenLDAP |
-| [CAREER OS](https://idrisshrs.github.io/projets/career-os/) | Veille quotidienne d'offres d'emploi, tri et tableau de bord | Python, FastAPI, PostgreSQL |
+| [CAREER OS](https://idrisshrs.github.io/projets/career-os/) | Collecte automatisée d'offres d'emploi, tri et tableau de bord | Python, FastAPI, PostgreSQL |
 | [LOCAL AI](https://idrisshrs.github.io/projets/local-ai/) | Agents IA exécutés sur mon PC, avec validation humaine des actions à risque | Python, modèles locaux, RAG |
 | [OcéanView](https://idrisshrs.github.io/laboratoire/oceanview/) | Application web d'équipe pour explorer des données océaniques | Python, Flask, MySQL |
 
