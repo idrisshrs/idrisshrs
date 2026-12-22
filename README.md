@@ -1,79 +1,52 @@
 <div align="center">
 
 # Idriss Haroussi
-### Backend · IA appliquée
+### Développeur backend Python / API
 
-Étudiant en BUT 3 Informatique à l'**IUT de Créteil-Vitry (UPEC)** · Île-de-France
+BUT 3 Informatique, UPEC (IUT de Créteil-Vitry) · Île-de-France
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat)](https://idrisshrs.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/idriss-haroussi/)
 
 </div>
 
----
-
 ## Ce que je cherche
 
-Un **stage backend du 8 mars au 11 juin 2027** (14 semaines), puis une **alternance backend dès septembre 2027** (sous réserve d'admission), en Île-de-France.
+- **Stage backend** de 14 semaines, du 8 mars au 11 juin 2027
+- **Alternance backend** de 24 mois dès septembre 2027
 
-*English: BUT 3 Computer Science student (UPEC, IUT Créteil-Vitry), looking for a backend internship from 8 March to 11 June 2027, then a backend work-study contract from September 2027, in the Paris region. Portfolio in English: [idrisshrs.github.io/en](https://idrisshrs.github.io/en/).*
+*English: third-year Computer Science student near Paris, looking for a backend internship (8 March to 11 June 2027), then a 24-month work-study contract from September 2027. [Portfolio in English](https://idrisshrs.github.io/en/).*
 
-Domaines visés, dans cet ordre :
+## Expérience
 
-- développement backend et API (Python, FastAPI, PostgreSQL) ;
-- IA appliquée et automatisation (RAG local, agents avec validation humaine) ;
-- données et SQL.
+**KOBENZO, développeur backend** (stage puis poursuite du développement, avril à août 2026)
 
----
+- Service Python/FastAPI d'analyse de marché, relié au backend Ruby on Rails d'une application mobile existante
+- Contribution à la migration et à la stabilisation des services et de PostgreSQL sur Render, avec Docker en local
+- [Lire l'étude de cas](https://github.com/idrisshrs/Analyse-de-marche-etude-de-cas) (sans code de l'entreprise)
 
-## À propos
+## Projets
 
-Je suis en troisième année de **BUT Informatique**, parcours *Administration, gestion et exploitation des données*. Je développe des API, des automatisations et des outils d'IA appliquée, et je cherche à savoir pour chacun ce qu'il fait, où il s'arrête et comment le vérifier.
+| Projet | Ce qu'il fait | Technologies |
+|---|---|---|
+| [Chatbot IAM](https://idrisshrs.github.io/laboratoire/chatbot-iam/) | Gérer des comptes et des droits en français. Projet à deux sur un socle fourni : j'ai développé l'authentification, le journal d'audit et les contrôles d'accès | FastAPI, React, MidPoint, OpenLDAP |
+| [CAREER OS](https://idrisshrs.github.io/projets/career-os/) | Veille quotidienne d'offres d'emploi, tri et tableau de bord | Python, FastAPI, PostgreSQL (Supabase) |
+| [LOCAL AI](https://idrisshrs.github.io/projets/local-ai/) | Agents IA exécutés sur mon PC, avec validation humaine des actions à risque | Python, modèles locaux, RAG |
+| [OcéanView](https://idrisshrs.github.io/laboratoire/oceanview/) | Application web d'équipe pour explorer des données océaniques | Python, Flask, MySQL |
 
-Pendant un stage de 8 semaines (20 avril au 12 juin 2026) dans une petite entreprise, KOBENZO, j'ai contribué à une application mobile existante : un service d'analyse de marché en Python et FastAPI relié à son backend Ruby on Rails, puis une contribution à la migration des services vers Render et à la préparation des builds Android. J'ai poursuivi le développement de l'application après le stage (juillet et août 2026). L'application et son backend existaient avant mon arrivée : je décris ma contribution, pas le produit.
+Le code de ces projets est privé. Je le présente volontiers en entretien.
 
-Le détail, les preuves et les limites de chaque projet sont sur le [portfolio](https://idrisshrs.github.io/).
-
----
-
-## Projets publics
+## Code public
 
 | Dépôt | Contenu |
 |---|---|
-| [Analyse-de-marche-etude-de-cas](https://github.com/idrisshrs/Analyse-de-marche-etude-de-cas) | Étude de cas rédigée de ma contribution au stage : un service d'analyse de marché FastAPI relié à une application mobile existante, migration vers Render. Aucun code de l'entreprise n'est publié. |
-| [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | SAÉ 2.02 (BUT 1) : graphe de proximité des stations Vélib' (triangulation de Delaunay avec SciPy), classe de graphe et Jarník-Prim écrits à la main, carte Folium. Le dossier `demo-api/`, ajouté en décembre 2026 avec un assistant de code, expose le graphe avec FastAPI et 5 tests. |
-| [Local-LLM-Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Environnement de test local : Ollama et Open WebUI sous Docker Compose, avec un Modelfile. |
-| [Linux-Infrastructure-Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | SAÉ 2.03 (BUT 1) : script Bash qui installe Apache2, Bind9 et ISC DHCP sur une maquette de TP. Il ne configure aucun des trois services. |
-
-## Projets privés
-
-Le code de mes projets privés (assistant RAG local, Chatbot IAM, Aubaine, LOCAL AI) est présenté en entretien. Leurs fiches sont sur le portfolio.
-
-- **Aubaine** : application Android (React Native, Expo, TypeScript) et API FastAPI avec PostgreSQL. Projet personnel, prototype testé sur appareil en version interne, sans utilisateurs, non publié. La version actuelle ne produit pas d'estimation de prix, faute de fournisseur.
-- **LOCAL AI** : agents et modèles locaux avec validation humaine avant les actions à risque.
-- **Assistant RAG local** : chaîne de la vidéo publique à un assistant interrogeable sur mon poste (transcription Whisper, corpus versionné, AnythingLLM). La qualité de ses réponses n'a pas été évaluée.
-- **Chatbot IAM** : projet à deux, ma part est l'essentiel de ce qui a été ajouté au socle fourni (authentification, audit, garde-fous).
-
----
+| [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | Graphe des stations Vélib', arbre couvrant minimal, carte interactive et API FastAPI testée |
+| [Local-LLM-Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Ollama et Open WebUI avec Docker Compose |
+| [Linux-Infrastructure-Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | Script Bash d'installation de services réseau : Apache2, Bind9, DHCP |
 
 ## Technologies
 
-Ce qui est visible dans le code public :
-
-```text
-Python · Bash · Docker Compose · Ollama · Open WebUI · SciPy · Folium · Git
-```
-
-Pratiqué en stage ou en projet privé (code non public) :
-
-```text
-Backend     FastAPI · PostgreSQL · SQL
-Mobile      React Native · Expo · TypeScript
-Infra       Render · GitHub Actions · Docker
-IA          LM Studio · Qdrant · AnythingLLM · Faster-Whisper
-Stage       Ruby on Rails : backend existant auquel j'ai branché mon service
-```
-
----
-
-Pour me joindre : [LinkedIn](https://www.linkedin.com/in/idriss-haroussi/) ou le [portfolio](https://idrisshrs.github.io/).
+**Développement** : Python, FastAPI, Flask, API REST, JavaScript, React, SQL<br>
+**Données** : PostgreSQL, MySQL, SQLite, Power BI<br>
+**Systèmes** : Docker, Linux, Bash, Git, GitHub Actions, Render<br>
+**IA** : RAG, modèles locaux, agents
