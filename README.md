@@ -40,7 +40,7 @@ Le code de ces projets est privé. Je le présente volontiers en entretien.
 
 | Dépôt | Contenu |
 |---|---|
-| [gestion-acces-api](https://github.com/idrisshrs/gestion-acces-api) | API de gestion des accès : demandes, validation, retrait, journal d'audit vérifiable. FastAPI, PostgreSQL, Docker, tests automatiques |
+| [gestion-acces-api](https://github.com/idrisshrs/gestion-acces-api) ([essayer en ligne](https://gestion-acces-api.vercel.app/)) | API de gestion des accès : demandes, validation, retrait, journal d'audit vérifiable. FastAPI, PostgreSQL, Docker, tests automatiques |
 | [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | Graphe des stations Vélib', arbre couvrant minimal, carte interactive et API FastAPI testée |
 | [Local-LLM-Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Ollama et Open WebUI avec Docker Compose |
 | [Linux-Infrastructure-Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | Script Bash d'installation de services réseau : Apache2, Bind9, DHCP |
