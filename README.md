@@ -30,7 +30,7 @@ BUT 3 Informatique, UPEC (IUT de Créteil-Vitry) · Île-de-France
 | Projet | Ce qu'il fait | Technologies |
 |---|---|---|
 | [Chatbot IAM](https://idrisshrs.github.io/laboratoire/chatbot-iam/) | Gérer des comptes et des droits en français. Projet à deux sur un socle fourni : j'ai développé l'authentification, le journal d'audit et les contrôles d'accès | FastAPI, React, MidPoint, OpenLDAP |
-| [CAREER OS](https://idrisshrs.github.io/projets/career-os/) | Veille quotidienne d'offres d'emploi, tri et tableau de bord | Python, FastAPI, PostgreSQL (Supabase) |
+| [CAREER OS](https://idrisshrs.github.io/projets/career-os/) | Veille quotidienne d'offres d'emploi, tri et tableau de bord | Python, FastAPI, PostgreSQL |
 | [LOCAL AI](https://idrisshrs.github.io/projets/local-ai/) | Agents IA exécutés sur mon PC, avec validation humaine des actions à risque | Python, modèles locaux, RAG |
 | [OcéanView](https://idrisshrs.github.io/laboratoire/oceanview/) | Application web d'équipe pour explorer des données océaniques | Python, Flask, MySQL |
 
@@ -40,6 +40,7 @@ Le code de ces projets est privé. Je le présente volontiers en entretien.
 
 | Dépôt | Contenu |
 |---|---|
+| [gestion-acces-api](https://github.com/idrisshrs/gestion-acces-api) | API de gestion des accès : demandes, validation, retrait, journal d'audit vérifiable. FastAPI, PostgreSQL, Docker, tests automatiques |
 | [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | Graphe des stations Vélib', arbre couvrant minimal, carte interactive et API FastAPI testée |
 | [Local-LLM-Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Ollama et Open WebUI avec Docker Compose |
 | [Linux-Infrastructure-Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | Script Bash d'installation de services réseau : Apache2, Bind9, DHCP |
