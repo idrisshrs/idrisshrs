@@ -41,7 +41,7 @@ Le détail, les preuves et les limites de chaque projet sont sur le [portfolio](
 | Dépôt | Contenu |
 |---|---|
 | [Analyse-de-marche-etude-de-cas](https://github.com/idrisshrs/Analyse-de-marche-etude-de-cas) | Étude de cas rédigée de ma contribution au stage : un service d'analyse de marché FastAPI relié à une application mobile existante, migration vers Render. Aucun code de l'entreprise n'est publié. |
-| [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | SAÉ 2.02 (BUT 1) : graphe de proximité des stations Vélib' (triangulation de Delaunay avec SciPy), classe de graphe et Jarník-Prim implémentés mais non appliqués aux stations, carte Folium. |
+| [Velib-Graph-Network-Optimizer](https://github.com/idrisshrs/Velib-Graph-Network-Optimizer) | SAÉ 2.02 (BUT 1) : graphe de proximité des stations Vélib' (triangulation de Delaunay avec SciPy), classe de graphe et Jarník-Prim écrits à la main, carte Folium. Le dossier `demo-api/`, ajouté en décembre 2026 avec un assistant de code, expose le graphe avec FastAPI et 5 tests. |
 | [Local-LLM-Infrastructure](https://github.com/idrisshrs/Local-LLM-Infrastructure) | Environnement de test local : Ollama et Open WebUI sous Docker Compose, avec un Modelfile. |
 | [Linux-Infrastructure-Automation](https://github.com/idrisshrs/Linux-Infrastructure-Automation) | SAÉ 2.03 (BUT 1) : script Bash qui installe Apache2, Bind9 et ISC DHCP sur une maquette de TP. Il ne configure aucun des trois services. |
 
@@ -49,7 +49,7 @@ Le détail, les preuves et les limites de chaque projet sont sur le [portfolio](
 
 Le code de mes projets privés (assistant RAG local, Chatbot IAM, Aubaine, LOCAL AI) est présenté en entretien. Leurs fiches sont sur le portfolio.
 
-- **Aubaine** : application Android (React Native, Expo, TypeScript) et API FastAPI avec PostgreSQL. Projet personnel, testé en interne, non publié.
+- **Aubaine** : application Android (React Native, Expo, TypeScript) et API FastAPI avec PostgreSQL. Projet personnel, prototype testé sur appareil en version interne, sans utilisateurs, non publié. La version actuelle ne produit pas d'estimation de prix, faute de fournisseur.
 - **LOCAL AI** : agents et modèles locaux avec validation humaine avant les actions à risque.
 - **Assistant RAG local** : chaîne de la vidéo publique à un assistant interrogeable sur mon poste (transcription Whisper, corpus versionné, AnythingLLM). La qualité de ses réponses n'a pas été évaluée.
 - **Chatbot IAM** : projet à deux, ma part est l'essentiel de ce qui a été ajouté au socle fourni (authentification, audit, garde-fous).
