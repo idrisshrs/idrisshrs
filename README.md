@@ -1,7 +1,7 @@
 <div align="center">
 
 # Idriss Haroussi
-### Développeur backend Python / API
+### Développeur Python, IA et automatisation
 
 BUT 3 Informatique, UPEC (IUT de Créteil-Vitry) · Île-de-France
 
@@ -12,10 +12,10 @@ BUT 3 Informatique, UPEC (IUT de Créteil-Vitry) · Île-de-France
 
 ## Ce que je cherche
 
-- **Stage backend** de 14 semaines, du 8 mars au 11 juin 2027
-- **Alternance backend** de 24 mois dès septembre 2027
+- **Stage** de 14 semaines, du 8 mars au 11 juin 2027
+- **Alternance** de 24 mois dès septembre 2027
 
-*English: third-year Computer Science student near Paris, looking for a backend internship (8 March to 11 June 2027), then a 24-month work-study contract from September 2027. [Portfolio in English](https://idrisshrs.github.io/en/).*
+*English: third-year Computer Science student near Paris, working with Python, AI and automation, looking for an internship (8 March to 11 June 2027), then a 24-month work-study contract from September 2027. [Portfolio in English](https://idrisshrs.github.io/en/).*
 
 ## Expérience
 
